@@ -58,7 +58,5 @@
 
 </div>
 
-# 📈 Contribution Graph:
-![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=MedHatimFasih&theme=tokyo-night&hide_border=true)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:00C9FF&height=120&section=footer" width="100%" alt="" />
