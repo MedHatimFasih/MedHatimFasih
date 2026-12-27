@@ -19,9 +19,6 @@
 - 💻 **EST Essaouira**, Cadi Ayyad University: Bachelor in Software Engineering (ISIL)
 - 📊 **EST El Kelâa des Sraghna**: DUT in Data Engineering
 
-# 💼 Experience:
-- 🌐 **MobileCom**, Casablanca: Full-Stack Development Intern
-- ☁️ **MobiArchitects**, Casablanca: Data Engineering Intern
 
 # 💻 Tech Stack:
 
